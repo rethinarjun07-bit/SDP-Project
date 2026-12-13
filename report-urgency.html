@@ -1,0 +1,63 @@
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Report: Urgency | JanSahaya</title>
+    <link rel="stylesheet" href="css/style.css">
+  </head>
+  <body>
+
+    <header>
+      <div class="wrap bar">
+        <a class="brand" href="index.html">JanSahaya</a>
+        <span class="motto">By the People, For the People.</span>
+      </div>
+    </header>
+
+    <main>
+
+      <div class="band">
+        <div class="wrap narrow">
+          <h1>Report a Public Issue</h1>
+          <p>Step 4: tell us how urgent the problem is. This gives your report its urgency score.</p>
+        </div>
+      </div>
+
+      <div class="wrap narrow">
+
+        <ol class="stepbar">
+            <li class="done">1. Details</li>
+            <li class="done">2. Problem</li>
+            <li class="done">3. Description</li>
+            <li class="current">4. Urgency</li>
+        </ol>
+
+        <div class="box form-section">
+          <h2>Step 4: How urgent is it?</h2>
+          <p>Pick the one that fits best. Your report is submitted when you choose.</p>
+
+          <a class="urgency-card urgency-low" href="report-submitted.html#low" onclick="submitReport('Low', 3)">
+            <strong>Low</strong>
+            <span class="score-tag">Urgency score: 3 / 10</span>
+            <p>Not dangerous. It can wait for a normal repair.</p>
+          </a>
+          <a class="urgency-card" href="report-submitted.html#medium" onclick="submitReport('Medium', 6)">
+            <strong>Medium</strong>
+            <span class="score-tag">Urgency score: 6 / 10</span>
+            <p>It is a nuisance and should be fixed soon.</p>
+          </a>
+          <a class="urgency-card urgency-high" href="report-submitted.html#high" onclick="submitReport('High', 9)">
+            <strong>High</strong>
+            <span class="score-tag">Urgency score: 9 / 10</span>
+            <p>It is dangerous or affects many people right now.</p>
+          </a>
+        </div>
+
+        <a class="btn btn-light-border" href="report-details.html">Back</a>
+        <p class="hint">Your report is saved in this browser when you choose an urgency.</p>
+
+      </div>
+    </main>
+    <script src="js/script.js"></script>
+  </body>
+</html>

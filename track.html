@@ -1,0 +1,168 @@
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Track a Report | JanSahaya</title>
+    <link rel="stylesheet" href="css/style.css">
+  </head>
+  <body>
+    <header>
+      <div class="wrap bar">
+        <a class="brand" href="index.html">JanSahaya</a>
+        <nav>
+          <a href="index.html">Home</a>
+          <a href="report.html">Report an Issue</a>
+          <a href="reports.html">Reported Issues</a>
+          <a href="track.html" class="active">Track a Report</a>
+          <a href="about.html">About</a>
+          <a href="contact.html">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <div class="band">
+        <div class="wrap">
+          <h1>Track a Report</h1>
+          <p>Choose a report ID to see its details.</p>
+        </div>
+      </div>
+      <div class="wrap narrow">
+        <div class="box">
+          <p>Your reports:</p>
+          <p id="my-report-buttons"></p>
+        </div>
+
+        <!-- Filled in by showTrackedReport() in js/script.js -->
+        <div class="box" id="my-report" style="display:none">
+          <h2>Report <span id="t-id"></span></h2>
+          <dl>
+            <dt>Issue</dt>
+            <dd id="t-title"></dd>
+            <dt>Category</dt>
+            <dd id="t-category"></dd>
+            <dt>Location</dt>
+            <dd id="t-location"></dd>
+            <dt>Date</dt>
+            <dd id="t-date"></dd>
+            <dt>Description</dt>
+            <dd id="t-description"></dd>
+            <dt>Urgency score</dt>
+            <dd id="t-urgency"></dd>
+            <dt>Status</dt>
+            <dd><span class="status">Waiting for Government Verification</span></dd>
+          </dl>
+          <p>Your report has been submitted for review. It is waiting for Government verification.</p>
+        </div>
+
+        <div class="box">
+          <p>These are sample reports.</p>
+          <p>
+          <a class="btn" href="#JS-DEMO-001">JS-DEMO-001</a>
+          <a class="btn" href="#JS-DEMO-002">JS-DEMO-002</a>
+          <a class="btn" href="#JS-DEMO-003">JS-DEMO-003</a>
+          <a class="btn" href="#JS-DEMO-004">JS-DEMO-004</a>
+          <a class="btn" href="#JS-DEMO-005">JS-DEMO-005</a>
+          </p>
+        </div>
+        <!-- A report box stays hidden until its ID is in the address bar (CSS :target) -->
+        <div class="box hidden" id="JS-DEMO-001">
+          <h2>Report JS-DEMO-001</h2>
+          <dl>
+            <dt>Issue</dt>
+            <dd>Pothole near bus stop</dd>
+            <dt>Category</dt>
+            <dd>Roads</dd>
+            <dt>Location</dt>
+            <dd>Ward 4</dd>
+            <dt>Date</dt>
+            <dd>2026-12-01</dd>
+            <dt>Urgency score</dt>
+            <dd>9 / 10 (High)</dd>
+            <dt>Status</dt>
+            <dd><span class="status">Waiting for Government Verification</span></dd>
+          </dl>
+          <p>Your report has been submitted for review. It is waiting for Government verification.</p>
+        </div>
+        <div class="box hidden" id="JS-DEMO-002">
+          <h2>Report JS-DEMO-002</h2>
+          <dl>
+            <dt>Issue</dt>
+            <dd>Low water pressure</dd>
+            <dt>Category</dt>
+            <dd>Water Supply</dd>
+            <dt>Location</dt>
+            <dd>Ward 2</dd>
+            <dt>Date</dt>
+            <dd>2026-12-03</dd>
+            <dt>Urgency score</dt>
+            <dd>6 / 10 (Medium)</dd>
+            <dt>Status</dt>
+            <dd><span class="status">Waiting for Government Verification</span></dd>
+          </dl>
+          <p>Your report has been submitted for review. It is waiting for Government verification.</p>
+        </div>
+        <div class="box hidden" id="JS-DEMO-003">
+          <h2>Report JS-DEMO-003</h2>
+          <dl>
+            <dt>Issue</dt>
+            <dd>Overflowing dustbin</dd>
+            <dt>Category</dt>
+            <dd>Garbage</dd>
+            <dt>Location</dt>
+            <dd>Ward 7</dd>
+            <dt>Date</dt>
+            <dd>2026-12-05</dd>
+            <dt>Urgency score</dt>
+            <dd>3 / 10 (Low)</dd>
+            <dt>Status</dt>
+            <dd><span class="status">Waiting for Government Verification</span></dd>
+          </dl>
+          <p>Your report has been submitted for review. It is waiting for Government verification.</p>
+        </div>
+        <div class="box hidden" id="JS-DEMO-004">
+          <h2>Report JS-DEMO-004</h2>
+          <dl>
+            <dt>Issue</dt>
+            <dd>Street light not working</dd>
+            <dt>Category</dt>
+            <dd>Electricity</dd>
+            <dt>Location</dt>
+            <dd>Ward 5</dd>
+            <dt>Date</dt>
+            <dd>2026-11-28</dd>
+            <dt>Urgency score</dt>
+            <dd>6 / 10 (Medium)</dd>
+            <dt>Status</dt>
+            <dd><span class="status">Waiting for Government Verification</span></dd>
+          </dl>
+          <p>Your report has been submitted for review. It is waiting for Government verification.</p>
+        </div>
+        <div class="box hidden" id="JS-DEMO-005">
+          <h2>Report JS-DEMO-005</h2>
+          <dl>
+            <dt>Issue</dt>
+            <dd>Blocked drain near market</dd>
+            <dt>Category</dt>
+            <dd>Drainage</dd>
+            <dt>Location</dt>
+            <dd>Ward 3</dd>
+            <dt>Date</dt>
+            <dd>2026-11-30</dd>
+            <dt>Urgency score</dt>
+            <dd>9 / 10 (High)</dd>
+            <dt>Status</dt>
+            <dd><span class="status">Waiting for Government Verification</span></dd>
+          </dl>
+          <p>Your report has been submitted for review. It is waiting for Government verification.</p>
+        </div>
+      </div>
+    </main>
+    <script src="js/script.js"></script>
+    <script>
+      showTrackButtons();
+      showTrackedReport();
+      window.onhashchange = showTrackedReport;
+    </script>
+  </body>
+</html>

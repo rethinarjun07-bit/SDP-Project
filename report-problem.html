@@ -1,0 +1,84 @@
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Report: The Problem | JanSahaya</title>
+    <link rel="stylesheet" href="css/style.css">
+  </head>
+  <body>
+
+    <header>
+      <div class="wrap bar">
+        <a class="brand" href="index.html">JanSahaya</a>
+        <span class="motto">By the People, For the People.</span>
+      </div>
+    </header>
+
+    <main>
+
+      <div class="band">
+        <div class="wrap narrow">
+          <h1>Report a Public Issue</h1>
+          <p>Step 2: tell us what the problem is and where it is.</p>
+        </div>
+      </div>
+
+      <div class="wrap narrow">
+
+        <ol class="stepbar">
+            <li class="done">1. Details</li>
+            <li class="current">2. Problem</li>
+            <li>3. Description</li>
+            <li>4. Urgency</li>
+        </ol>
+
+        <p class="required-note">Fields marked <span class="required">*</span> are required.</p>
+
+        <form class="report-form" action="report-details.html" method="get" onsubmit="saveStep2()">
+
+          <fieldset class="box form-section">
+            <legend>Step 2: About the problem</legend>
+            <div class="field">
+              <label for="issue-title">Issue Title <span class="required">*</span></label>
+              <input id="issue-title" type="text" placeholder="Example: Deep pothole near the bus stop" maxlength="100" required>
+            </div>
+            <div class="grid">
+              <div class="field">
+                <label for="issue-category">Issue Category <span class="required">*</span></label>
+                <select id="issue-category" required>
+                  <option value="">Select a category</option>
+                  <option>Roads</option>
+                  <option>Water Supply</option>
+                  <option>Electricity</option>
+                  <option>Garbage</option>
+                  <option>Drainage</option>
+                  <option>Sanitation</option>
+                  <option>Other</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="issue-location">Location <span class="required">*</span></label>
+                <input id="issue-location" type="text" placeholder="Street, area or ward" required>
+              </div>
+            </div>
+            <div class="grid">
+              <div class="field">
+                <label for="issue-landmark">Nearby Landmark <span class="optional">(optional)</span></label>
+                <input id="issue-landmark" type="text" placeholder="Example: Opposite the school">
+              </div>
+              <div class="field">
+                <label for="issue-date">Date of Issue <span class="required">*</span></label>
+                <input id="issue-date" type="date" required>
+              </div>
+            </div>
+          </fieldset>
+
+          <a class="btn btn-light-border" href="report.html">Back</a>
+          <button class="btn submit-btn" type="submit">Next: Description</button>
+        </form>
+
+      </div>
+    </main>
+    <script src="js/script.js"></script>
+  </body>
+</html>

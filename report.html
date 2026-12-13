@@ -1,0 +1,73 @@
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Report a Public Issue | JanSahaya</title>
+    <link rel="stylesheet" href="css/style.css">
+  </head>
+  <body>
+
+    <header>
+      <div class="wrap bar">
+        <a class="brand" href="index.html">JanSahaya</a>
+        <span class="motto">By the People, For the People.</span>
+      </div>
+    </header>
+
+    <main>
+
+      <div class="band">
+        <div class="wrap narrow">
+          <h1>Report a Public Issue</h1>
+          <p>See a damaged road, a water leak or a pile of garbage in your area? Tell us in four short steps.</p>
+        </div>
+      </div>
+
+      <div class="wrap narrow">
+
+        <section class="guidelines">
+          <h2>Before Submitting Your Report</h2>
+          <ul>
+            <li>Provide the correct location.</li>
+            <li>Explain the problem clearly.</li>
+            <li>Select the appropriate category.</li>
+            <li>Upload a photograph if available.</li>
+            <li>Avoid submitting duplicate reports.</li>
+          </ul>
+        </section>
+
+        <ol class="stepbar">
+            <li class="current">1. Details</li>
+            <li>2. Problem</li>
+            <li>3. Description</li>
+            <li>4. Urgency</li>
+        </ol>
+
+        <p class="required-note">Fields marked <span class="required">*</span> are required.</p>
+
+        <!-- saveStep1() saves the answers before going to the next page -->
+        <form class="report-form" action="report-problem.html" method="get" onsubmit="saveStep1()">
+
+          <fieldset class="box form-section">
+            <legend>Step 1: Your details</legend>
+            <div class="grid">
+              <div class="field">
+                <label for="full-name">Full Name <span class="required">*</span></label>
+                <input id="full-name" type="text" placeholder="Enter your full name" required>
+              </div>
+              <div class="field">
+                <label for="email-address">Email Address <span class="required">*</span></label>
+                <input id="email-address" type="email" placeholder="name@example.com" required>
+              </div>
+            </div>
+          </fieldset>
+
+          <button class="btn submit-btn" type="submit">Next: The Problem</button>
+          <p class="hint">Your report is saved in this browser and shown on the Reported Issues page.</p>
+        </form>
+
+      </div>
+    </main>
+    <script src="js/script.js"></script>
+  </body>
+</html>

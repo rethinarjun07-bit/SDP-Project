@@ -1,0 +1,60 @@
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Report: Description | JanSahaya</title>
+    <link rel="stylesheet" href="css/style.css">
+  </head>
+  <body>
+
+    <header>
+      <div class="wrap bar">
+        <a class="brand" href="index.html">JanSahaya</a>
+        <span class="motto">By the People, For the People.</span>
+      </div>
+    </header>
+
+    <main>
+
+      <div class="band">
+        <div class="wrap narrow">
+          <h1>Report a Public Issue</h1>
+          <p>Step 3: describe the problem in your own words.</p>
+        </div>
+      </div>
+
+      <div class="wrap narrow">
+
+        <ol class="stepbar">
+            <li class="done">1. Details</li>
+            <li class="done">2. Problem</li>
+            <li class="current">3. Description</li>
+            <li>4. Urgency</li>
+        </ol>
+
+        <p class="required-note">Fields marked <span class="required">*</span> are required.</p>
+
+        <form class="report-form" action="report-urgency.html" method="get" onsubmit="saveStep3()">
+
+          <fieldset class="box form-section">
+            <legend>Step 3: Describe the problem</legend>
+            <div class="field">
+              <label for="issue-description">Description of the Problem <span class="required">*</span></label>
+              <textarea id="issue-description" rows="6" placeholder="What is the problem? Since when has it been there?" required></textarea>
+            </div>
+            <div class="field">
+              <label for="issue-photo">Upload Photo <span class="optional">(optional)</span></label>
+              <input id="issue-photo" type="file" accept="image/*">
+              <p class="hint">A clear photo helps, but you can skip this.</p>
+            </div>
+          </fieldset>
+
+          <a class="btn btn-light-border" href="report-problem.html">Back</a>
+          <button class="btn submit-btn" type="submit">Next: Urgency</button>
+        </form>
+
+      </div>
+    </main>
+    <script src="js/script.js"></script>
+  </body>
+</html>

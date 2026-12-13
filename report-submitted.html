@@ -1,0 +1,70 @@
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Report Submitted | JanSahaya</title>
+    <link rel="stylesheet" href="css/style.css">
+  </head>
+  <body>
+
+    <header>
+      <div class="wrap bar">
+        <a class="brand" href="index.html">JanSahaya</a>
+        <span class="motto">By the People, For the People.</span>
+      </div>
+    </header>
+
+    <main>
+      <div class="band">
+        <div class="wrap narrow">
+          <h1>Report Submitted</h1>
+          <p>Thank you for taking the time to report a problem.</p>
+        </div>
+      </div>
+
+      <div class="wrap narrow">
+
+        <div class="box status-card">
+          <p class="status-label">Report status</p>
+          <p class="status-big">Waiting for Government Verification</p>
+          <p>Your report has been submitted for review. It is waiting for Government verification.</p>
+        </div>
+        <div>
+          <div class="box score-box score-low hidden" id="low">
+            <p class="status-label">Urgency score</p>
+            <p class="score-number">3 / 10</p>
+            <p><strong>Low urgency.</strong> It is not dangerous and can wait for a normal repair.</p>
+          </div>
+          <div class="box score-box hidden" id="medium">
+            <p class="status-label">Urgency score</p>
+            <p class="score-number">6 / 10</p>
+            <p><strong>Medium urgency.</strong> It should be fixed soon.</p>
+          </div>
+          <div class="box score-box score-high hidden" id="high">
+            <p class="status-label">Urgency score</p>
+            <p class="score-number">9 / 10</p>
+            <p><strong>High urgency.</strong> It is dangerous or affects many people.</p>
+          </div>
+          <div class="box score-box score-default">
+            <p class="status-label">Urgency score</p>
+            <p class="score-number">6 / 10</p>
+            <p><strong>Medium urgency.</strong> It should be fixed soon.</p>
+          </div>
+        </div>
+
+        <div class="box reference-box">
+          <p>Your Reference Number: <strong id="ref-number">JS-DEMO-001</strong></p>
+          <p class="hint">Use this number on the Track a Report page.</p>
+        </div>
+
+        <a class="btn" href="reports.html">See Reported Issues</a>
+
+        <a class="btn" href="report.html">Report Another Issue</a>
+        <a class="btn btn-light-border" href="index.html">Back to Home</a>
+
+      </div>
+    </main>
+    <script src="js/script.js"></script>
+    <script>showLastId();</script>
+  </body>
+</html>

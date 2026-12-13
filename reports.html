@@ -1,0 +1,119 @@
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Reported Issues | JanSahaya</title>
+    <link rel="stylesheet" href="css/style.css">
+  </head>
+  <body>
+    <header>
+      <div class="wrap bar">
+        <a class="brand" href="index.html">JanSahaya</a>
+        <nav>
+          <a href="index.html">Home</a>
+          <a href="report.html">Report an Issue</a>
+          <a href="reports.html" class="active">Reported Issues</a>
+          <a href="track.html">Track a Report</a>
+          <a href="about.html">About</a>
+          <a href="contact.html">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <div class="band">
+        <div class="wrap">
+          <h1>Reported Issues</h1>
+          <p>Your reports are shown at the top, followed by sample reports. Choose a category to narrow the list.</p>
+        </div>
+      </div>
+      <div class="wrap">
+        <!-- The category buttons are radio buttons; CSS hides the rows that do not match -->
+        <div>
+          <input type="radio" name="f" id="f-all" checked>
+          <label for="f-all">All</label>
+          <input type="radio" name="f" id="f-roads">
+          <label for="f-roads">Roads</label>
+          <input type="radio" name="f" id="f-water">
+          <label for="f-water">Water Supply</label>
+          <input type="radio" name="f" id="f-electricity">
+          <label for="f-electricity">Electricity</label>
+          <input type="radio" name="f" id="f-garbage">
+          <label for="f-garbage">Garbage</label>
+          <input type="radio" name="f" id="f-drainage">
+          <label for="f-drainage">Drainage</label>
+          <div class="scroll">
+            <table>
+              <thead>
+                <tr>
+                <th>Report ID</th>
+                <th>Issue title</th>
+                <th>Category</th>
+                <th>Location</th>
+                <th>Date</th>
+                <th>Urgency</th>
+                <th>Status</th>
+                <th>Details</th>
+                </tr>
+              </thead>
+              <tbody id="report-rows">
+                <tr class="roads">
+                  <td>JS-DEMO-001</td>
+                  <td>Pothole near bus stop</td>
+                  <td>Roads</td>
+                  <td>Ward 4</td>
+                  <td>2026-12-01</td>
+                  <td>High (9/10)</td>
+                  <td><span class="status">Waiting for Government Verification</span></td>
+                  <td><a href="track.html#JS-DEMO-001">View</a></td>
+                </tr>
+                <tr class="water">
+                  <td>JS-DEMO-002</td>
+                  <td>Low water pressure</td>
+                  <td>Water Supply</td>
+                  <td>Ward 2</td>
+                  <td>2026-12-03</td>
+                  <td>Medium (6/10)</td>
+                  <td><span class="status">Waiting for Government Verification</span></td>
+                  <td><a href="track.html#JS-DEMO-002">View</a></td>
+                </tr>
+                <tr class="garbage">
+                  <td>JS-DEMO-003</td>
+                  <td>Overflowing dustbin</td>
+                  <td>Garbage</td>
+                  <td>Ward 7</td>
+                  <td>2026-12-05</td>
+                  <td>Low (3/10)</td>
+                  <td><span class="status">Waiting for Government Verification</span></td>
+                  <td><a href="track.html#JS-DEMO-003">View</a></td>
+                </tr>
+                <tr class="electricity">
+                  <td>JS-DEMO-004</td>
+                  <td>Street light not working</td>
+                  <td>Electricity</td>
+                  <td>Ward 5</td>
+                  <td>2026-11-28</td>
+                  <td>Medium (6/10)</td>
+                  <td><span class="status">Waiting for Government Verification</span></td>
+                  <td><a href="track.html#JS-DEMO-004">View</a></td>
+                </tr>
+                <tr class="drainage">
+                  <td>JS-DEMO-005</td>
+                  <td>Blocked drain near market</td>
+                  <td>Drainage</td>
+                  <td>Ward 3</td>
+                  <td>2026-11-30</td>
+                  <td>High (9/10)</td>
+                  <td><span class="status">Waiting for Government Verification</span></td>
+                  <td><a href="track.html#JS-DEMO-005">View</a></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </main>
+    <script src="js/script.js"></script>
+    <script>showReports();</script>
+  </body>
+</html>
